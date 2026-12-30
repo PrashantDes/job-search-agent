@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Personal data & generated outputs
+Applications/
+*.xlsx
+~$*.xlsx
+*Resume*.pdf
+*Resume*.docx
+*CV*.pdf
+*CV*.docx
+
+# OS artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,102 @@
+{
+  "location_keywords": [
+    "india",
+    "gurgaon",
+    "gurugram",
+    "ncr",
+    "noida",
+    "delhi",
+    "bengaluru",
+    "bangalore",
+    "hyderabad",
+    "pune",
+    "remote",
+    "apac"
+  ],
+  "role_include_keywords": [
+    "data analyst",
+    "analytics engineer",
+    "data engineer",
+    "clinical data",
+    "rwe",
+    "real world evidence",
+    "real-world evidence",
+    "bi analyst",
+    "bi developer",
+    "business intelligence",
+    "biostatistics",
+    "healthcare analyst",
+    "junior data",
+    "associate data",
+    "data analytics",
+    "data intern"
+  ],
+  "title_exclude_keywords": [
+    "senior",
+    "sr.",
+    "sr ",
+    "lead",
+    "principal",
+    "staff",
+    "manager",
+    "director",
+    "vp ",
+    "head of",
+    "architect",
+    "iii",
+    "iv"
+  ],
+  "skill_keywords": [
+    "sql",
+    "python",
+    "pandas",
+    "aws",
+    "s3",
+    "lambda",
+    "glue",
+    "redshift",
+    "athena",
+    "pyspark",
+    "spark",
+    "power bi",
+    "dax",
+    "dbt",
+    "star schema",
+    "data modeling",
+    "etl",
+    "elt",
+    "clinical",
+    "healthcare",
+    "biotech",
+    "pharma",
+    "rwe",
+    "statistics",
+    "regression",
+    "forecasting",
+    "github actions",
+    "pytest",
+    "fastapi",
+    "streamlit",
+    "excel",
+    "fabric"
+  ],
+  "greenhouse_boards": [
+    {"company": "Twin Health", "slug": "twinhealth", "category": "Healthtech Startup"},
+    {"company": "Flatiron Health", "slug": "flatironhealth", "category": "Clinical RWE"},
+    {"company": "Komodo Health", "slug": "komodohealth", "category": "Healthcare Data"},
+    {"company": "Recursion", "slug": "recursionpharmaceuticals", "category": "Biotech AI"}
+  ],
+  "lever_boards": [
+    {"company": "Hevo Data", "slug": "hevodata", "category": "Data Startup"}
+  ],
+  "ashby_boards": [
+    {"company": "Atlan", "slug": "atlan", "category": "Data Startup"},
+    {"company": "Airbyte", "slug": "airbyte", "category": "Data Engineering"},
+    {"company": "MotherDuck", "slug": "motherduck", "category": "Data Startup"}
+  ],
+  "smartrecruiters_boards": [
+    {"company": "Sanofi", "slug": "Sanofi", "category": "Dream Company (Pharma GCC)"},
+    {"company": "Sutherland", "slug": "Sutherland", "category": "Healthcare / Data"}
+  ],
+  "workday_boards": []
+}
